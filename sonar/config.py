@@ -12,9 +12,9 @@ sample spacing in range = c / (2*fs) = 3.6 mm  (finer than the resolution).
 FS = 48_000            # Hz
 F0, F1 = 2_000, 10_000 # Hz chirp sweep
 T_CHIRP = 0.010        # s
-REC_DURATION = 0.150   # s total record per shot (covers sound-card latency + 10 m)
+REC_DURATION = 0.350   # s total record per shot (covers sound-card latency + 10 m)
 MAX_RANGE = 5.0        # m
-GUARD_RANGE = 0.15     # m blanked after the direct path (speaker->mic leakage)
+GUARD_RANGE = 0.46     # m blanked after the direct path (speaker->mic leakage)
 TEMP_C = 25.0          # air temperature in deg C
 
 def speed_of_sound(temp_c=TEMP_C):
